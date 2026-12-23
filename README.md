@@ -8,6 +8,10 @@ Entry for make.fun's "One Word for Your Wi-Fi Speed Right Now" bounty: a small
 Python program that writes one word for the writer's Wi-Fi speed, backed by a
 punchy note of eight words or fewer, all inside 180 characters.
 
+The word is "Prehistoric" and the note sends a Zoom call by carrier dinosaur:
+a specific modern scene, a carrier-pigeon riff, and the laugh on the final
+word.
+
 ## Run
 
 ```sh
@@ -15,4 +19,6 @@ python3 main.py
 ```
 
 Writes the text to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-Standard library only.
+Standard library only; no dependencies. The script validates the entry
+(single line, 1-180 characters, one word plus a note of at most eight words)
+before writing it and sets `entry.txt` permissions to 644.

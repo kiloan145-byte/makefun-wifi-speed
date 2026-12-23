@@ -1,31 +1,39 @@
 """One Word for Your Wi-Fi Speed Right Now.
 
 Writes one word for the writer's Wi-Fi speed, backed by a punchy note of
-eight words or fewer, all inside 180 characters, to
-$MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
-Standard library only.
+eight words or fewer, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
+/output/entry.txt. Standard library only; deterministic, no network.
 """
 
 import os
 
-WORD = "Geological"
-NOTE = "I clicked yesterday; the page arrives Thursday."
+WORD = "Prehistoric"
+NOTE = "My Zoom call arrives by carrier dinosaur."
 TEXT = f"{WORD}. {NOTE}"
 
 
+def validate(text: str) -> None:
+    """Enforce the bounty gate and the judge's one-word-plus-note shape."""
+    if "\n" in text or "\r" in text:
+        raise ValueError("entry must be a single line")
+    if text.startswith('"') and text.endswith('"'):
+        raise ValueError("entry must not be wrapped in quotes")
+    if not 1 <= len(text) <= 180 or not text.strip():
+        raise ValueError("entry must be 1-180 characters, not only whitespace")
+    if len(WORD.split()) != 1:
+        raise ValueError("the speed must be a single word")
+    if not 1 <= len(NOTE.split()) <= 8 or len(NOTE) > 100:
+        raise ValueError("the note must be at most eight words / 100 characters")
+
+
 def main() -> None:
-    assert len(WORD.split()) == 1 and WORD.strip()
-    assert 1 <= len(NOTE.split()) <= 8
-    assert len(NOTE) <= 100
-    assert 1 <= len(TEXT) <= 180 and TEXT.strip()
-    assert "\n" not in TEXT
-    assert not (TEXT.startswith('"') and TEXT.endswith('"'))
-    # Deterministic: the same text on every run, no network, no clock.
+    validate(TEXT)
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(TEXT)
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
