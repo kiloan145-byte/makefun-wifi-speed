@@ -3,12 +3,16 @@
 Writes one word for the writer's Wi-Fi speed, backed by a punchy note of
 eight words or fewer, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 /output/entry.txt. Standard library only; deterministic, no network.
+
+The word is "Coy": five bars promise everything, then the signal turns
+shy the moment anyone actually clicks. The betrayal timing is the joke,
+and it lands in six words total.
 """
 
 import os
 
-WORD = "Prehistoric"
-NOTE = "My Zoom call arrives by carrier dinosaur."
+WORD = "Coy"
+NOTE = "Five bars until I click."
 TEXT = f"{WORD}. {NOTE}"
 
 

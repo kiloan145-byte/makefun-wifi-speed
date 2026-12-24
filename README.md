@@ -8,9 +8,14 @@ Entry for make.fun's "One Word for Your Wi-Fi Speed Right Now" bounty: a small
 Python program that writes one word for the writer's Wi-Fi speed, backed by a
 punchy note of eight words or fewer, all inside 180 characters.
 
-The word is "Prehistoric" and the note sends a Zoom call by carrier dinosaur:
-a specific modern scene, a carrier-pigeon riff, and the laugh on the final
-word.
+The word is "Coy" and the note is "Five bars until I click.": the signal
+promises everything, then turns shy at the exact moment of use. Six words
+total, the laugh on the final word, and a betrayal every reader has lived.
+
+Earlier rounds tried era metaphors ("Geological", then "Prehistoric"); the
+field was crowded with glacial/prehistoric/archaeological entries and the
+rebuild ranked worse, so the final entry switches to a concrete modern
+scene with a sharper, shorter punchline.
 
 ## Run
 
