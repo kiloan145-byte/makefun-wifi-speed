@@ -14,8 +14,11 @@ total, the laugh on the final word, and a betrayal every reader has lived.
 
 Earlier rounds tried era metaphors ("Geological", then "Prehistoric"); the
 field was crowded with glacial/prehistoric/archaeological entries and the
-rebuild ranked worse, so the final entry switches to a concrete modern
-scene with a sharper, shorter punchline.
+rebuild ranked worse (647/1402), so the final entry switches to a concrete
+modern scene with a sharper, shorter punchline. Duel finalists included
+"Limbo. Ninety-nine percent since breakfast.", "Bar-hopping. Room to room,
+chasing one bar.", and "Ritual. Unplug, wait, pray, reconnect, repeat.";
+"Coy" won on instant laugh, recognition, and economy (29 characters).
 
 ## Run
 

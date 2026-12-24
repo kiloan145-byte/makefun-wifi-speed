@@ -6,7 +6,9 @@ eight words or fewer, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 
 The word is "Coy": five bars promise everything, then the signal turns
 shy the moment anyone actually clicks. The betrayal timing is the joke,
-and it lands in six words total.
+and it lands in six words total. Era metaphors (geological, prehistoric)
+ranked worse in a field crowded with them, so the final entry keeps the
+scene concrete, modern, and instantly recognizable.
 """
 
 import os
